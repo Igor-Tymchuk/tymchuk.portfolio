@@ -16,8 +16,8 @@ export const translations = {
     hero: {
       role: "// FULLSTACK DEVELOPER",
       tagline: "I turn your ideas into functional and beautiful programs.",
-      location: "UKRAINE — AVAILABLE",
-      coords: "50.4501° N, 30.5234° E",
+      location: "POLAND — AVAILABLE",
+      coords: "51.3976° N, 16.2102° E",
       scroll: "SCROLL",
     },
     about: {
@@ -187,8 +187,8 @@ export const translations = {
     hero: {
       role: "// ФУЛСТЕК РОЗРОБНИК",
       tagline: "Перетворюю ваші ідеї на функціональні та красиві програми.",
-      location: "УКРАЇНА — ДОСТУПНИЙ",
-      coords: "50.4501° пн.ш., 30.5234° сх.д.",
+      location: "ПОЛЬЩА — ДОСТУПНИЙ",
+      coords: "51.3976° пн.ш., 16.2102° сх.д.",
       scroll: "ГОРТАЙ",
     },
     about: {
@@ -350,8 +350,8 @@ export const translations = {
     hero: {
       role: "// FULLSTACK DEVELOPER",
       tagline: "Zmieniam Twoje pomysły w funkcjonalne i piękne programy.",
-      location: "UKRAINA — DOSTĘPNY",
-      coords: "50.4501° N, 30.5234° E",
+      location: "POLSKA — DOSTĘPNY",
+      coords: "51.3976° N, 16.2102° E",
       scroll: "PRZEWIŃ",
     },
     about: {
