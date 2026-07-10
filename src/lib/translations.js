@@ -24,8 +24,8 @@ export const translations = {
       index: "01",
       label: "ABOUT",
       heading1: "MY NAME IS",
-      heading2: "IGOR",
-      bio1: "I am a fullstack developer passionate about building robust, scalable applications. My toolkit spans HTML, CSS, JavaScript, React, Redux, SASS, TypeScript, and Node.js — with hands-on experience across modern JS libraries and frameworks.",
+      heading2: "IHOR",
+      bio1: "I am a fullstack developer passionate about building robust, scalable applications. My toolkit spans HTML, CSS, JavaScript, React, Next, Redux, SASS, TypeScript, and Node.js — with hands-on experience across modern JS libraries and frameworks.",
       bio2: "Calm, attentive, and optimistic — I approach every project with clarity and a sense of humor. I believe great software is built at the intersection of technical precision and creative thinking.",
       softSkillsLabel: "// SOFT SKILLS",
       softSkills: [
@@ -109,10 +109,10 @@ export const translations = {
       footerLeft: "UKRAINE / REMOTE",
     },
     footer: {
-      text: "IGOR TYMCHUK — FULLSTACK DEVELOPER",
+      text: "IHOR TYMCHUK — FULLSTACK DEVELOPER",
     },
     resume: {
-      title: "IGOR TYMCHUK",
+      title: "IHOR TYMCHUK",
       subtitle: "Fullstack Developer",
       sections: {
         contact: "CONTACT",
@@ -188,7 +188,7 @@ export const translations = {
       role: "// ФУЛСТЕК РОЗРОБНИК",
       tagline: "Перетворюю ваші ідеї на функціональні та красиві програми.",
       location: "ПОЛЬЩА — ДОСТУПНИЙ",
-      coords: "51.3976° пн.ш., 16.2102° сх.д.",
+      coords: "51.3976° N, 16.2102° E",
       scroll: "ГОРТАЙ",
     },
     about: {
@@ -196,7 +196,7 @@ export const translations = {
       label: "ПРО МЕНЕ",
       heading1: "МЕНЕ ЗВАТИ",
       heading2: "ІГОР",
-      bio1: "Я фулстек розробник, який захоплюється створенням надійних, масштабованих додатків. Мій інструментарій охоплює HTML, CSS, JavaScript, React, Redux, SASS, TypeScript та Node.js — з практичним досвідом у сучасних JS бібліотеках і фреймворках.",
+      bio1: "Я фулстек розробник, який захоплюється створенням надійних, масштабованих додатків. Мій інструментарій охоплює HTML, CSS, JavaScript, React, Next, Redux, SASS, TypeScript та Node.js — з практичним досвідом у сучасних JS бібліотеках і фреймворках.",
       bio2: "Спокійний, уважний та оптимістичний — я підходжу до кожного проєкту з ясністю та почуттям гумору. Вірю, що велике ПЗ створюється на перетині технічної точності та креативного мислення.",
       softSkillsLabel: "// SOFT SKILLS",
       softSkills: [
@@ -283,7 +283,7 @@ export const translations = {
       text: "ІГОР ТИМЧУК — ФУЛСТЕК РОЗРОБНИК",
     },
     resume: {
-      title: "IGOR TYMCHUK",
+      title: "IHOR TYMCHUK",
       subtitle: "Fullstack Розробник",
       sections: {
         contact: "КОНТАКТИ",
@@ -358,8 +358,8 @@ export const translations = {
       index: "01",
       label: "O MNIE",
       heading1: "NAZYWAM SIĘ",
-      heading2: "IGOR",
-      bio1: "Jestem fullstack developerem pasjonującym się tworzeniem solidnych, skalowalnych aplikacji. Mój zestaw narzędzi obejmuje HTML, CSS, JavaScript, React, Redux, SASS, TypeScript i Node.js — z praktycznym doświadczeniem w nowoczesnych bibliotekach i frameworkach JS.",
+      heading2: "IHOR",
+      bio1: "Jestem fullstack developerem pasjonującym się tworzeniem solidnych, skalowalnych aplikacji. Mój zestaw narzędzi obejmuje HTML, CSS, JavaScript, React, Next, Redux, SASS, TypeScript i Node.js — z praktycznym doświadczeniem w nowoczesnych bibliotekach i frameworkach JS.",
       bio2: "Spokojny, uważny i optymistyczny — podchodzę do każdego projektu z jasnością i poczuciem humoru. Wierzę, że świetne oprogramowanie powstaje na przecięciu technicznej precyzji i kreatywnego myślenia.",
       softSkillsLabel: "// SOFT SKILLS",
       softSkills: [
@@ -443,10 +443,10 @@ export const translations = {
       footerLeft: "UKRAINA / ZDALNIE",
     },
     footer: {
-      text: "IGOR TYMCHUK — FULLSTACK DEVELOPER",
+      text: "IHOR TYMCHUK — FULLSTACK DEVELOPER",
     },
     resume: {
-      title: "IGOR TYMCHUK",
+      title: "IHOR TYMCHUK",
       subtitle: "Fullstack Developer",
       sections: {
         contact: "KONTAKT",
